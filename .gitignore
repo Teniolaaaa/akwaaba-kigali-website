@@ -1,0 +1,15 @@
+# Development files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Documentation
+*.md
+!README.md
+
+# Temporary files
+*.tmp
+*.log
+download-*.html
+mobile-test.html
