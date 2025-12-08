@@ -3,158 +3,855 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akwaaba Kigali - Authentic Rwandan Cuisine</title>
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/responsive.css">
-    <link rel="stylesheet" href="css/animations.css">
+    <meta name="description" content="Akwaaba Kigali - Best West African Restaurant in Kigali, Rwanda. Authentic Ghanaian cuisine, Jollof rice, Banku, and more. Call/WhatsApp +250784844055. Located at KG 11 Avenue, Zindiro, Kigali.">
+    <meta name="keywords" content="West African food, Ghanaian restaurant, Kigali restaurant, Akwaaba Kigali, authentic African cuisine, Jollof rice, Banku, Waakye, best African food Rwanda">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍲</text></svg>">
+    
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Akwaaba Kigali Restaurant">
+    <meta property="og:title" content="Akwaaba Kigali - Authentic West African Cuisine in Kigali">
+    <meta property="og:description" content="Experience authentic Ghanaian and West African cuisine in the heart of Kigali">
+    <meta property="og:image" content="https://lh3.googleusercontent.com/p/AF1QipNzMLUfT5PKSBG-eFtsCcB_3bzBIgrpmCBU_jkO=w1920-h1080">
+    
+    <title>Akwaaba Kigali - Authentic West African Cuisine in Kigali</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css?v=2">
+    <link rel="stylesheet" href="css/new-responsive.css?v=2">
 </head>
 <body>
-    <header>
-        <nav>
-            <div class="logo">Akwaaba Kigali</div>
-            <button class="hamburger" aria-label="Menu">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="menu.html">Menu</a></li>
-                <li><a href="services.html">Services</a></li>
-                <li><a href="gallery.html">Gallery</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="faq.html">FAQ</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li><a href="reservations.html">Reservations</a></li>
-            </ul>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/250784844055" class="whatsapp-float" target="_blank" aria-label="Contact us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav-logo">
+                <span>Akwaaba Kigali</span>
+            </a>
+
+            <div class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link active-link">Home</a></li>
+                    <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="#menu" class="nav-link">Menu</a></li>
+                    <li class="nav-item"><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li class="nav-item"><a href="#booking" class="nav-link">Book Table</a></li>
+                    <li class="nav-item"><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="nav-close" id="nav-close">
+                    <i class="fas fa-times"></i>
+                </div>
+            </div>
+
+            <div class="nav-btns">
+                <div class="nav-toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
         </nav>
     </header>
 
-    <section class="hero">
-        <img src="https://lh3.googleusercontent.com/p/AF1QipNzMLUfT5PKSBG-eFtsCcB_3bzBIgrpmCBU_jkO=w1920-h1080" alt="Akwaaba Kigali" class="hero-image">
-        <div class="hero-text">
-            <h1>Welcome to Akwaaba Kigali – Authentic West African Cuisine</h1>
-            <p class="tagline">West African Foods At Service 🔸 Daily Delivery • Professional Event Catering 🔸 Local Meals Available • Speak Your Choice</p>
-            <a href="reservations.html" class="cta-button">Book a Table</a>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-wrapper container">
+            <div class="hero-content">
+                <span class="hero-badge">Authentic West African Cuisine in Kigali</span>
+                <h1 class="hero-title">Taste <span class="highlight">Authentic Ghanaian</span> Cuisine in Kigali</h1>
+                <p class="hero-subtitle">Experience home-style West African dishes made fresh daily with traditional recipes and authentic ingredients.</p>
+
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">View Full Menu <i class="fas fa-arrow-right"></i></a>
+                    <a href="#booking" class="btn btn-secondary">
+                        <i class="fas fa-calendar-check"></i> Book a Table
+                    </a>
+                    <a href="https://wa.me/250784844055" class="btn btn-secondary" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Order on WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="https://i.pinimg.com/736x/7c/8b/95/7c8b9596198ce88fe7d0973b887e16a8.jpg" alt="Authentic Ghanaian Food" loading="eager">
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <a href="#about">
+                <i class="fas fa-chevron-down"></i>
+            </a>
         </div>
     </section>
 
-    <section class="featured-dishes">
-        <h2>Featured Dishes</h2>
-        <div class="carousel">
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipNlwbYBNxOhgDDlLBTHwG9pvfXgeg318lqBK9dY=w800-h600" alt="Jollof Rice">
-                    <h3>Jollof Rice</h3>
-                    <p>Our signature West African Jollof Rice, perfectly seasoned with aromatic spices</p>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Akwaaba Kigali</h2>
+                <p class="section-subtitle">Bringing West African Flavors to Your Table</p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipNzMLUfT5PKSBG-eFtsCcB_3bzBIgrpmCBU_jkO=w800-h600" alt="Akwaaba Kigali Restaurant" loading="lazy">
+                    <div class="about-image-overlay">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                </div>
+
+                <div class="about-text">
+                    <h3>Your Home Away From Home</h3>
+                    <p>Welcome to <strong>Akwaaba Kigali</strong>, where the rich flavors of Ghana and West Africa come alive in the heart of Kigali. We specialize in authentic Ghanaian cuisine, prepared with love and the finest fresh ingredients.</p>
+                    
+                    <p>Our mission is simple: to bring you the taste of home through traditional recipes passed down through generations. Whether you're craving a comforting plate of Jollof rice, Banku and Tilapia, or authentic Waakye, we have something special waiting for you.</p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>100% Authentic Ghanaian Recipes</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Fresh, Quality Ingredients</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Warm African Hospitality</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Home-Style Cooking</span>
+                        </div>
+                    </div>
+
+                    <p class="about-cta-text">Experience the warmth of African hospitality and the richness of Ghanaian flavors. Every dish tells a story, and we're excited to share ours with you.</p>
+                    
+                    <div class="about-locations">
+                        <h4>📍 Find Us At:</h4>
+                        <p><strong>Kigali:</strong> KG 11 Avenue - Zindiro, Kigali, Rwanda</p>
+                    </div>
                 </div>
             </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeQywzYJkEkEcouhsQBMKMZjUDfmLd-xAkRS4I8nt2Y9AB6987kcuEH9pUA0Og0XAWETviZxawxh4RnaJ5pkyuO7hTTOVDYIx4RbOBky9i&s=10" alt="Banku and Tilapia">
-                    <h3>Banku and Tilapia</h3>
-                    <p>Traditional fermented corn dough served with grilled tilapia</p>
-                </div>
-            </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipNUldlNvw_MVWDSp1eUX_WTFxkJYylxTrgYqhP4=w800-h600" alt="Fufu">
-                    <h3>Fufu</h3>
-                    <p>Traditional pounded yam served with rich, flavorful soup</p>
-                </div>
-            </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-zSTb8r0GNLWm41eF41zse2UpGpA8UtiLZg&s" alt="Waakye">
-                    <h3>Waakye</h3>
-                    <p>Rice and beans cooked with millet leaves, a beloved Ghanaian staple</p>
-                </div>
-            </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipNQp0UEIzFkMS-hN2wO30_6psVNDPHeuDWOVbcc=w800-h600" alt="West African Cuisine">
-                    <h3>West African Cuisine</h3>
-                    <p>Authentic West African dishes prepared with traditional recipes and fresh ingredients</p>
-                </div>
-            </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipMMevp9l36qYXTtyTY_nzUbIPDfVNqnl1QBVACo=w800-h600" alt="Fried Rice">
-                    <h3>Fried Rice</h3>
-                    <p>Delicious fried rice with vegetables, chicken, and authentic West African flavors</p>
-                </div>
-            </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://i.pinimg.com/736x/c5/b9/0f/c5b90f152a2bcc2189634ec9f5d0a8c3.jpg" alt="BBQ">
-                    <h3>BBQ</h3>
-                    <p>Smoky and flavorful barbecue with traditional spices and marinades</p>
-                </div>
-            </div>
-            <div class="carousel-slide">
-                <div class="dish-card">
-                    <img src="https://files.selar.co/temp-merchant-images/VerifiedCourses/VerifiedCoursesn-a-1687223996-jpeg-selar.co-20230620011956.jpeg" alt="Grilled Chicken">
-                    <h3>Grilled Chicken</h3>
-                    <p>Perfectly grilled chicken seasoned with West African spices and herbs</p>
-                </div>
-            </div>
-            <button class="carousel-prev">‹</button>
-            <button class="carousel-next">›</button>
-        </div>
-        <div class="whatsapp-order">
-            <a href="https://wa.me/c/250784844055" target="_blank" class="whatsapp-button">📱 Order via WhatsApp</a>
         </div>
     </section>
 
-    <footer>
-        <div class="footer-tagline">
-            <p><strong>West African Foods At Service</strong></p>
-            <p>🔸 Daily Delivery • Professional Event Catering 🔸 Local Meals Available • Speak Your Choice</p>
-            <p>☎️ +250 784 844 055 | 📍 KG 11 Avenue - Zindiro, Kigali</p>
-            <p style="margin-top: 15px; color: #b8956f; font-size: 14px;">Mon-Fri: 9AM-8:30PM | Sat: 12AM-8:30PM | Sun: 1PM-7PM</p>
+    <!-- Menu Section -->
+    <section class="menu section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Explore Our Authentic West African Dishes</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="menu-search-wrapper">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="menuSearch" placeholder="Search for dishes (e.g., Jollof, Chicken, Banku)..." autocomplete="off">
+                    <button id="clearSearch" class="clear-search" style="display: none;"><i class="fas fa-times"></i></button>
+                </div>
+            </div>
+
+            <!-- Menu Categories -->
+            <div class="menu-categories">
+                <button class="menu-category-btn active" data-category="all">All</button>
+                <button class="menu-category-btn" data-category="ghanaian">Ghanaian</button>
+                <button class="menu-category-btn" data-category="bbq">BBQ</button>
+                <button class="menu-category-btn" data-category="soup">Soups</button>
+                <button class="menu-category-btn" data-category="special">Specials</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid">
+                <!-- GHANAIAN DISHES -->
+                <div class="menu-category-section ghanaian" data-category="ghanaian">
+                    <h3 class="menu-section-title">🇬🇭 Ghana Menu</h3>
+                    <div class="menu-items">
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>Jollof Rice</h4>
+                                <span class="menu-price">Small: 6,500 RWF | Large: 8,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Signature West African one-pot rice cooked in rich tomato sauce with aromatic spices, bell peppers, and scotch bonnet. A beloved party staple across Ghana.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Fried Rice</h4>
+                                <span class="menu-price">Small: 5,500 RWF | Large: 8,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Colorful stir-fried rice with mixed vegetables, carrots, green beans, peas, and your choice of protein. Perfectly seasoned with soy sauce and local spices.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Waakye</h4>
+                                <span class="menu-price">Small: 7,800 RWF | Large: 10,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Classic Ghanaian rice and beans cooked with millet leaves (sorghum) giving it a distinctive reddish-brown color. Served with spaghetti, gari, fried plantain, and protein.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Kenkey</h4>
+                                <span class="menu-price">Small: 9,500 RWF | Large: 12,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Fermented corn dough wrapped in corn husks and steamed to perfection. Served with grilled tilapia, shito (black pepper sauce), and fresh tomato-onion salsa.</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>Fufu</h4>
+                                <span class="menu-price">Small: 9,500 RWF | Large: 12,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Smooth pounded cassava and plantain swallow that melts in your mouth. Served with your choice of light soup, groundnut soup, palm nut soup, or okro stew.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Red Red</h4>
+                                <span class="menu-price">Small: 7,800 RWF | Large: 9,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Velvety black-eyed peas simmered in palm oil with onions, tomatoes, ginger, and aromatic spices. Served with ripe fried plantain and gari for an authentic Ghanaian street food experience.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Kontomire</h4>
+                                <span class="menu-price">Small: 8,500 RWF | Large: 12,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Nutritious cocoyam leaves (taro leaves) cooked with smoked fish, crab, palm oil, and spices. A delicacy from the Ashanti region served with boiled yam, plantain, or rice.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Omuto</h4>
+                                <span class="menu-price">Small: 9,500 RWF | Large: 12,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Delicate rice balls hand-rolled from soft cooked rice. A Northern Ghanaian specialty perfect for dipping in soups and stews, offering a lighter alternative to fufu.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Kelewele</h4>
+                                <span class="menu-price">Small: 5,000 RWF | Large: 8,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Addictive spicy fried plantain cubes marinated in ginger, garlic, cayenne pepper, and aromatic spices. A popular Ghanaian street snack that pairs perfectly with peanuts or as a side dish.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Light Soup</h4>
+                                <span class="menu-price">Small: 8,000 RWF | Large: 15,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Aromatic tomato-based broth infused with African spices, ginger, garlic, and scotch bonnet. Loaded with assorted meat, fish, or seafood. Perfect with fufu, rice balls, or yam.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Gravy</h4>
+                                <span class="menu-price">Small: 7,500 RWF | Large: 12,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Rich hearty meat stew simmered with tomatoes, onions, garden eggs (eggplant), carrots, and green beans. Served over rice or yam for a comforting homestyle meal.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Banku</h4>
+                                <span class="menu-price">Small: 9,500 RWF | Large: 12,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Smooth fermented corn and cassava dough with a slightly sour tangy flavor. Perfectly paired with grilled tilapia, okro stew, and fiery shito pepper sauce - a coastal Ghanaian favorite.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BBQ MENU -->
+                <div class="menu-category-section bbq" data-category="bbq">
+                    <h3 class="menu-section-title">🔥 BBQ Menu - Full Portions (With Chips)</h3>
+                    <div class="menu-items">
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>BBQ Goat (5 sticks)</h4>
+                                <span class="menu-price">10,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Tender marinated goat meat skewers grilled over charcoal. Seasoned with African spices, ginger, garlic, and suya pepper blend. Served with crispy chips and spicy shito sauce.</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>BBQ Chicken (Full)</h4>
+                                <span class="menu-price">16,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Whole chicken marinated overnight in West African spices, grilled to perfection with smoky charred edges. Juicy, flavorful, and served with golden fries and coleslaw.</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>BBQ Beef (5 sticks)</h4>
+                                <span class="menu-price">9,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Premium beef chunks threaded on skewers, rubbed with suya spice (groundnut powder, ginger, paprika, cayenne). Flame-grilled for that authentic chop bar taste with chips.</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>BBQ Pork (1kg)</h4>
+                                <span class="menu-price">10,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Generous portion of pork ribs and chunks marinated in honey, soy, and African spices. Slow-grilled until caramelized and tender. Perfect for sharing with friends and family.</p>
+                        </div>
+                        <div class="menu-item featured">
+                            <div class="menu-item-header">
+                                <h4>African Chicken (Full)</h4>
+                                <span class="menu-price">22,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Premium free-range village chicken marinated in traditional herbs and spices. Smoky, tender, and full of flavor. A true taste of authentic African grilling with chips and sides.</p>
+                        </div>
+                    </div>
+                    
+                    <h3 class="menu-section-title">🔥 BBQ Menu - Individual Portions</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Goat Stick (Leg)</h4>
+                                <span class="menu-price">5,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Single tender goat leg grilled with suya spices. Perfect for a quick snack or appetizer.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Chicken Drumstick</h4>
+                                <span class="menu-price">5,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Juicy grilled chicken drumstick marinated in aromatic spices. Great for on-the-go.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Beef Stick</h4>
+                                <span class="menu-price">2,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Single skewer of flame-grilled beef seasoned with West African spices.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Pork Stick</h4>
+                                <span class="menu-price">2,500 RWF</span>
+                            </div>
+                            <p class="menu-description">One skewer of succulent pork glazed with honey and spices.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>African Chicken (Half)</h4>
+                                <span class="menu-price">12,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Half portion of premium village chicken grilled to smoky perfection.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SOUPS -->
+                <div class="menu-category-section soup" data-category="soup">
+                    <h3 class="menu-section-title">🍲 Soup Menu</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Groundnut Soup</h4>
+                                <span class="menu-price">Small: 2,000 RWF | Large: 3,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Creamy peanut butter soup enriched with tomatoes, onions, and African spices. A Ghanaian classic that's nutty, smooth, and perfectly spiced. Best enjoyed with fufu, rice balls, or boiled yam.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Okro Soup</h4>
+                                <span class="menu-price">Small: 2,000 RWF | Large: 3,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Silky okra soup with a thick, viscous texture loaded with smoked fish, crab, and meat. Seasoned with dawadawa (fermented locust beans) for authentic depth. Perfect with banku or eba.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Pepper Soup</h4>
+                                <span class="menu-price">Small: 2,500 RWF | Large: 4,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Fiery aromatic broth infused with alligator pepper, calabash nutmeg, uziza seeds, and scotch bonnet. A traditional medicinal soup that clears the sinuses and warms the soul.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Cow Leg Soup</h4>
+                                <span class="menu-price">Small: 3,000 RWF | Large: 5,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Rich gelatinous soup with tender cow foot (khalli/cow leg) simmered for hours until melt-in-your-mouth soft. Packed with collagen and flavor. A delicacy for those who appreciate authentic African cooking.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Tilapia Soup</h4>
+                                <span class="menu-price">Small: 5,200 RWF | Large: 9,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Fresh whole tilapia cooked in light tomato broth with garden eggs, tomatoes, and hot peppers. The fish is tender, flaky, and infused with aromatic spices. A coastal Ghanaian favorite.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Chicken Soup</h4>
+                                <span class="menu-price">Small: 6,000 RWF | Large: 10,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Hearty chicken light soup with tender pieces of free-range chicken, tomatoes, onions, and African spices. Comforting, nourishing, and bursting with homestyle flavor.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Goat Soup</h4>
+                                <span class="menu-price">Small: 4,800 RWF | Large: 8,600 RWF</span>
+                            </div>
+                            <p class="menu-description">Savory goat meat soup slow-cooked until tender in tomato broth with ginger, garlic, and hot peppers. Rich in flavor with a slight gamey taste that goat lovers crave.</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Beef Soup</h4>
+                                <span class="menu-price">Small: 4,200 RWF | Large: 8,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Classic beef light soup with chunks of tender beef, tomatoes, garden eggs, and aromatic spices. A satisfying, protein-rich soup that pairs wonderfully with any swallow.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SWALLOWS & SIDES -->
+                <div class="menu-category-section special" data-category="special">
+                    <h3 class="menu-section-title">🍚 Swallows & Sides</h3>
+                    <div class="menu-items">
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Banku</h4>
+                                <span class="menu-price">1,300 RWF</span>
+                            </div>
+                            <p class="menu-description">Single ball of fermented corn and cassava dough - perfect side for soups and stews</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Ugali / Kokonte</h4>
+                                <span class="menu-price">1,300 RWF</span>
+                            </div>
+                            <p class="menu-description">Firm cassava flour swallow (East African ugali / Ghanaian kokonte) - versatile side dish</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Eba</h4>
+                                <span class="menu-price">2,000 RWF</span>
+                            </div>
+                            <p class="menu-description">Nigerian garri (cassava flakes) swallow - smooth, elastic, and filling base for soups</p>
+                        </div>
+                        <div class="menu-item">
+                            <div class="menu-item-header">
+                                <h4>Kenkey</h4>
+                                <span class="menu-price">1,500 RWF</span>
+                            </div>
+                            <p class="menu-description">Single portion of steamed fermented corn wrapped in corn husk - pairs well with fish and pepper</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="menu-cta">
+                <p>Can't decide? Call us for recommendations!</p>
+                <a href="https://wa.me/250784844055" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Order Now on WhatsApp</a>
+            </div>
         </div>
-        <div class="social-media">
-            <svg width="0" height="0" style="position: absolute;">
-                <defs>
-                    <linearGradient id="instagram-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-                        <stop offset="0%" style="stop-color:#833AB4;stop-opacity:1" />
-                        <stop offset="50%" style="stop-color:#E1306C;stop-opacity:1" />
-                        <stop offset="100%" style="stop-color:#FCAF45;stop-opacity:1" />
-                    </linearGradient>
-                </defs>
-            </svg>
-            <a href="https://www.instagram.com/akwaabakigali?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" aria-label="Instagram">
-                <svg width="24" height="24" viewBox="0 0 24 24">
-                    <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
-                </svg>
-                Instagram
-            </a>
-            <a href="https://www.tiktok.com/@experience_akwaaba?is_from_webapp=1&sender_device=pc" target="_blank" aria-label="TikTok">
-                <svg width="24" height="24" viewBox="0 0 24 24">
-                    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
-                </svg>
-                TikTok
-            </a>
-            <a href="https://wa.me/250784844055" target="_blank" aria-label="WhatsApp">
-                <svg width="24" height="24" viewBox="0 0 24 24">
-                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-                </svg>
-                WhatsApp
-            </a>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Gallery</h2>
+                <p class="section-subtitle">A Taste of Our Delicious Offerings</p>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipNlwbYBNxOhgDDlLBTHwG9pvfXgeg318lqBK9dY=w800-h600" alt="Jollof Rice" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Jollof Rice</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipNUldlNvw_MVWDSp1eUX_WTFxkJYylxTrgYqhP4=w800-h600" alt="Fufu and Soup" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Fufu & Soup</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipNQp0UEIzFkMS-hN2wO30_6psVNDPHeuDWOVbcc=w800-h600" alt="West African Cuisine" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Traditional Meals</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipMMevp9l36qYXTtyTY_nzUbIPDfVNqnl1QBVACo=w800-h600" alt="Fried Rice" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Fried Rice</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/c5/b9/0f/c5b90f152a2bcc2189634ec9f5d0a8c3.jpg" alt="BBQ" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>BBQ Delights</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://files.selar.co/temp-merchant-images/VerifiedCourses/VerifiedCoursesn-a-1687223996-jpeg-selar.co-20230620011956.jpeg" alt="Grilled Chicken" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Grilled Chicken</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-zSTb8r0GNLWm41eF41zse2UpGpA8UtiLZg&s" alt="Waakye" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Waakye</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://lh3.googleusercontent.com/p/AF1QipNzMLUfT5PKSBG-eFtsCcB_3bzBIgrpmCBU_jkO=w800-h600" alt="Restaurant" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Our Restaurant</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/1200x/27/fb/56/27fb56c9c336f3cd77fcd128b8ac5999.jpg" alt="Ghanaian Food" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Authentic Ghanaian Cuisine</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/3f/c1/a9/3fc1a9257d229a8208f3125d243bf22c.jpg" alt="West African Dishes" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Traditional Plates</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/ab/f3/b9/abf3b9c5ee0cfbbf24f49acabba34ea2.jpg" alt="African Cuisine" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Delicious Meals</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/a2/6e/68/a26e685b020dc2966cc2cda752808a9e.jpg" alt="Ghanaian Specialties" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Special Dishes</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/f4/2c/02/f42c021739ab154e3dd6441614946f7f.jpg" alt="African Food" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Home Cooked Flavors</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/736x/55/c4/90/55c4901c2bd941111f8293b46da3ca85.jpg" alt="Traditional Food" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Authentic Recipes</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/1200x/ea/3d/e5/ea3de5e5e5b3d54b7cfd1c18470f1a5f.jpg" alt="Ghanaian Feast" loading="lazy">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <p>Feast for All</p>
+                    </div>
+                </div>
+            </div>
         </div>
-        <p>&copy; 2025 Akwaaba Kigali. All rights reserved.</p>
+    </section>
+
+    <!-- Table Booking Section -->
+    <section class="booking section" id="booking">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Reserve Your Table</h2>
+                <p class="section-subtitle">Book ahead and guarantee your spot for an authentic West African dining experience</p>
+            </div>
+
+            <div class="booking-wrapper">
+                <div class="booking-info">
+                    <h3>Why Book With Us?</h3>
+                    <ul class="booking-benefits">
+                        <li><i class="fas fa-check-circle"></i> Guaranteed seating at your preferred time</li>
+                        <li><i class="fas fa-check-circle"></i> Pre-order special dishes in advance</li>
+                        <li><i class="fas fa-check-circle"></i> Perfect for groups and celebrations</li>
+                        <li><i class="fas fa-check-circle"></i> Quick confirmation via WhatsApp</li>
+                    </ul>
+                    <div class="booking-contact">
+                        <p><i class="fas fa-phone"></i> Prefer to call? <a href="tel:+250784844055">+250 784 844 055</a></p>
+                        <p><i class="fab fa-whatsapp"></i> WhatsApp us: <a href="https://wa.me/250784844055" target="_blank">+250 784 844 055</a></p>
+                    </div>
+                </div>
+
+                <form class="booking-form" action="https://wa.me/250784844055" method="get" target="_blank" onsubmit="return handleBooking(event)">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> Full Name *</label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone"><i class="fas fa-phone"></i> Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+250 xxx xxx xxx">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date"><i class="fas fa-calendar"></i> Date *</label>
+                            <input type="date" id="date" name="date" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="time"><i class="fas fa-clock"></i> Time *</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests"><i class="fas fa-users"></i> Number of Guests *</label>
+                            <select id="guests" name="guests" required>
+                                <option value="">Select number</option>
+                                <option value="1">1 Guest</option>
+                                <option value="2">2 Guests</option>
+                                <option value="3">3 Guests</option>
+                                <option value="4">4 Guests</option>
+                                <option value="5">5 Guests</option>
+                                <option value="6">6 Guests</option>
+                                <option value="7-10">7-10 Guests</option>
+                                <option value="10+">10+ Guests</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-comment"></i> Special Requests (Optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any special requirements, dietary restrictions, or celebration details..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <i class="fab fa-whatsapp"></i> Send Reservation via WhatsApp
+                    </button>
+                    <p class="form-note">You'll be redirected to WhatsApp to confirm your booking</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <p class="section-subtitle">We'd Love to Hear From You</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-text">
+                            <h4>Location</h4>
+                            <p><strong>Kigali:</strong> KG 11 Avenue - Zindiro, Kigali, Rwanda</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div class="contact-text">
+                            <h4>Phone</h4>
+                            <p><a href="tel:+250784844055">+250 784 844 055</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div class="contact-text">
+                            <h4>WhatsApp</h4>
+                            <p><a href="https://wa.me/250784844055" target="_blank">+250 784 844 055</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-text">
+                            <h4>Opening Hours</h4>
+                            <p>Mon-Fri: 9AM - 8:30PM</p>
+                            <p>Sat: 12PM - 8:30PM</p>
+                            <p>Sun: 1PM - 7PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <a href="https://www.instagram.com/akwaabakigali" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://www.tiktok.com/@experience_akwaaba" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                            <a href="https://wa.me/250784844055" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3987.5168410770616!2d30.1290284!3d-1.9461910999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x19dca7d76f45c0c9%3A0x3c364b96e57878c8!2sAkwaaba%20Kigali!5e0!3m2!1sen!2srw!4v1764766855211!5m2!1sen!2srw" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+
+            <div class="faq-simple">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do I need to make a reservation?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Reservations are recommended for dinner and weekends. Walk-ins welcome based on availability. Book via WhatsApp at +250 784 844 055.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What are your opening hours?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Mon-Fri: 9AM-8:30PM, Sat: 12PM-8:30PM, Sun: 1PM-7PM. Kitchen closes 30 minutes before closing.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Where are you located?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We're at KG 11 Avenue - Zindiro, Kigali, Rwanda. Accessible by public transport with parking available. Call +250 784 844 055 for directions.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you offer takeaway and delivery?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! Order via WhatsApp at +250 784 844 055. Takeaway ready in 20-30 minutes. Delivery available throughout Kigali.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Do you cater events?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely! We cater weddings, birthdays, corporate events, and parties. Contact us via WhatsApp at +250 784 844 055 to discuss arrangements.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is your restaurant family-friendly?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We welcome families with children. Our diverse menu has something for everyone, and we can accommodate special children's portions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-fire"></i> Akwaaba Kigali</h3>
+                    <p>Authentic West African Cuisine in the heart of Kigali. Experience the taste of home away from home.</p>
+                    <div class="footer-social">
+                        <a href="https://www.instagram.com/akwaabakigali" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.tiktok.com/@experience_akwaaba" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="https://wa.me/250784844055" target="_blank" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Opening Hours</h4>
+                    <ul class="footer-hours">
+                        <li><span>Mon-Fri: 9AM - 8:30PM</span></li>
+                        <li><span>Sat: 12PM - 8:30PM</span></li>
+                        <li><span>Sun: 1PM - 7PM</span></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> KG 11 Avenue - Zindiro, Kigali</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+250784844055">+250 784 844 055</a></li>
+                        <li><i class="fab fa-whatsapp"></i> <a href="https://wa.me/250784844055" target="_blank">WhatsApp Us</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2025 Akwaaba Kigali. All rights reserved. | Authentic West African Cuisine in Kigali</p>
+            </div>
+        </div>
     </footer>
 
-    <!-- Floating WhatsApp Button -->
-    <a href="https://wa.me/250784844055" target="_blank" class="whatsapp-float" aria-label="WhatsApp">
-        <svg width="32" height="32" viewBox="0 0 24 24" fill="white">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
-        </svg>
-    </a>
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
 
-    <script src="js/main.js"></script>
-    <script src="js/mobile-menu.js"></script>
-    <script src="js/carousel.js"></script>
-    <script src="js/scroll.js"></script>
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
 </body>
 </html>
